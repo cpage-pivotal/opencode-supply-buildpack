@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "dependencies": {
     "opencode": {
-      "version": "2.4.1",
+      "version": "2.4.3",
       "failOnUpdate": true,
       "license": "MIT",
-      "purl": "pkg:github/anomalyco/opencode@2.4.1",
+      "purl": "pkg:github/anomalyco/opencode@2.4.3",
       "source": "https://github.com/anomalyco/opencode",
-      "sourceCommit": "6f0514052a3c859894ad01bb14cc14dda1e44b96",
+      "sourceCommit": "4e517ca4987fd57daffef1b47dd16c31c165b114",
       "security": {
         "minimumSecureVersion": "1.18.22",
         "fixedAdvisories": [
@@ -31,13 +31,13 @@
       "assets": {
         "amd64": {
           "filename": "opencode-linux-x64.tar.gz",
-          "url": "https://github.com/anomalyco/opencode/releases/download/v2.4.1/opencode-linux-x64.tar.gz",
-          "sha256": "9ddd18e3faf64eaeccf6a0fcbc96a5c7a14520ae5fd5b61e5be51d894f478b47"
+          "url": "https://github.com/anomalyco/opencode/releases/download/v2.4.3/opencode-linux-x64.tar.gz",
+          "sha256": "1bf509e8055b00693bf14d1623fd74712a7c6c107565e2acf38044944e7535d7"
         },
         "arm64": {
           "filename": "opencode-linux-arm64.tar.gz",
-          "url": "https://github.com/anomalyco/opencode/releases/download/v2.4.1/opencode-linux-arm64.tar.gz",
-          "sha256": "cb28cf94541aeb62a4b2ea5997a99b5dd6bae595a772f36fbe279299f2032a4f"
+          "url": "https://github.com/anomalyco/opencode/releases/download/v2.4.3/opencode-linux-arm64.tar.gz",
+          "sha256": "6c7390a391917b0c241a1530b2efb40ac7255d9a2c49dd363f5c7dc8178adaeb"
         }
       }
     },
