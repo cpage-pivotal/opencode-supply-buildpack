@@ -9,8 +9,13 @@
       "source": "https://github.com/anomalyco/opencode",
       "sourceCommit": "d98c6c183c72d0f9aa66108721b2a27c04936df2",
       "security": {
-        "minimumSecureVersion": "1.18.22",
+        "minimumSecureVersion": "2.2.6",
         "fixedAdvisories": [
+          {
+            "id": "GHSA-6rrh-crf8-pfvx",
+            "affectedVersions": ">=2.0.0 <2.2.6",
+            "url": "https://github.com/anomalyco/opencode/security/advisories/GHSA-6rrh-crf8-pfvx"
+          },
           {
             "id": "GHSA-632h-h47v-g4x4",
             "affectedVersions": ">=1.14.30 <1.18.22",

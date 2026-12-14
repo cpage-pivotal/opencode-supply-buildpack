@@ -25,8 +25,8 @@ issue is in this buildpack or in upstream opencode.
 
 - Dependencies are fetched over HTTPS only and pinned by SHA-256, both when
   downloaded and when taken from the cache or a cached release.
-- `config/dependencies.json` records a security floor for opencode (1.18.22,
-  which fixes GHSA-632h-h47v-g4x4) and the advisories it fixes.
+- `config/dependencies.json` records a security floor for opencode (2.2.6,
+  which fixes GHSA-6rrh-crf8-pfvx) and the advisories it fixes.
   `make dependencies` fails if the pinned opencode is below that floor.
 - OpenCode archives are checked for exactly one `opencode` entry and no absolute
   or parent-directory paths before extraction.
