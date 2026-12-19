@@ -8,7 +8,7 @@ version it pins.
 | Component | Supported |
 | --- | --- |
 | Buildpack 1.0.x | Yes |
-| OpenCode 2.5.x bundled here | Yes |
+| OpenCode 2.6.x bundled here | Yes |
 | Earlier versions | No |
 
 ## Reporting a vulnerability
