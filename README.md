@@ -14,7 +14,7 @@ buildpack therefore writes no opencode configuration and reads no service
 bindings.
 
 - Buildpack: **1.0.0**
-- OpenCode: **2.6.4**
+- OpenCode: **2.6.7**
 - Architectures: Linux amd64 and arm64
 
 ## Usage
